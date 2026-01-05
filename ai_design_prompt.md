@@ -92,6 +92,7 @@
     - create/update system architecture in drawio xml format (docs/[en|zh]/system_architecture.drawio)
     - create/update operation sequence diagram in markdown format (docs/[en|zh]/operation_sequence_{seq}_{operation_name}.md) for each operation
         - should address local json file handling, tmp files handling
+        - should also provide PDF versions (docs/[en|zh]/operation_sequence_{seq}_{operation_name}.pdf) by using `npx -y -p @mermaid-js/mermaid-cli mmdc -i input.md -o output.pdf`
     - create/update test plan in markdown format (docs/[en|zh]/test_plan.md)
     - create/update test case in markdown format (docs/[en|zh]/test_case_{test_case_name}.md) for each test case
     - create/update design spec in markdown format (docs/[en|zh]/design_spec.md)
@@ -101,6 +102,10 @@
         - should include how to start/stop the backend service
         - should include how to use git to checkout to specific branch
     - create/update LICENSE.md in markdown format (LICENSE.md)
+    - create/update PROJECT_OVERVIEW.md in markdown format (${workspaceFolder}/PROJECT_OVERVIEW.md)
+        - it should be project's technical overview for developer / new developer
+        - should address the tech stack for implementation
+        - should address system architecture, components, directory structure, developer workflow
     - for drawio format document, no background color (labelBackgroundColor=none).
     - create/update the API spec in markdown format (docs/[en|zh]/api_spec.md); i will provide this to other team members to implement the API. should have below sections:
         - API Goals and Use Case

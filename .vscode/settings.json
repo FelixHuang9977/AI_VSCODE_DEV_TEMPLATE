@@ -5,6 +5,8 @@
     "python.testing.unittestEnabled": false,
     "python.testing.pytestEnabled": true,
     "cSpell.words": [
+        "ASGI",
+        "asyncio",
         "celerybeat",
         "Connor",
         "Cython",
@@ -19,6 +21,7 @@
         "ipython",
         "lptn",
         "mkdocs",
+        "mmdc",
         "mypy",
         "nosetests",
         "pipenv",

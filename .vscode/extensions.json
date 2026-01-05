@@ -8,6 +8,7 @@
         "ms-python.debugpy",
         "ms-python.vscode-python-envs",
         "gruntfuggly.todo-tree",
-        "pesosz.antigravity-auto-accept"
+        "pesosz.antigravity-auto-accept",
+        "tomoki1207.pdf"
     ]
 }
