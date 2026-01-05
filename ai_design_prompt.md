@@ -17,6 +17,9 @@
     - should be able to run as a service in linux;  (ignore this in windows)
     - should be able to deploy by pip by wheel
     - support CI by github actions
+    - use .env to store environment variables, use ascii encoding
+    - have a requirements.txt for production environment (without pytest)
+    - have a requirements_pytest.txt for pytest environment
 
 # Deployment:
     - should be able to deploy by pip by wheel
@@ -88,10 +91,11 @@
     - for each document, create both english version and chinese version; save the documents in docs folder; if exist, update it according to language.
     - create/update system architecture in drawio xml format (docs/[en|zh]/system_architecture.drawio)
     - create/update operation sequence diagram in markdown format (docs/[en|zh]/operation_sequence_{seq}_{operation_name}.md) for each operation
+        - should address local json file handling, tmp files handling
     - create/update test plan in markdown format (docs/[en|zh]/test_plan.md)
     - create/update test case in markdown format (docs/[en|zh]/test_case_{test_case_name}.md) for each test case
     - create/update design spec in markdown format (docs/[en|zh]/design_spec.md)
-    - create/update README.md in markdown format (docs/[en|zh]/README.md)
+    - create/update README.md in markdown format (docs/[en|zh]/README.md, copy/update english version to ${workspaceFolder}/README.md)
         - should include how to launch, install, and deploy 
         - should include how to check if port 9000 is used
         - should include how to start/stop the backend service
